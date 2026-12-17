@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets: API keys live in .env, never committed
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite3
+
+# Class slides/exams: never committed
+materials/
+
+# Mac
+.DS_Store
